@@ -1,5 +1,3 @@
-## Homework Tracker
-
 Welcome to the homework-tracker-web wiki!
 
 ## Contents:
